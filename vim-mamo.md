@@ -10,3 +10,6 @@
 `A`で末尾に入力
 ### 例: 先頭のコメントを消す場合
 `3x` + `.`
+
+## この記事良きかな…。
+https://qiita.com/KeitaNakamura/items/660789ac68e9d6bbe44e
